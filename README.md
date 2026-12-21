@@ -2,7 +2,7 @@
 
 Bedrock är en anteckningsapp för macOS och Windows. Anteckningarna är vanliga markdown-filer i en mapp på din dator. Det finns inget konto och ingen molntjänst, och filerna går att öppna i vilken annan editor som helst.
 
-![Bedrock med en projektanteckning, filträd och kalender](docs/editor.webp)
+![Bedrock i mörkt läge med en anteckning om en vandring, filträd, kalender och bakåtlänkar](docs/editor.webp)
 
 [Ladda ner senaste versionen](https://github.com/huglab-dev/bedrock-md-releases/releases/latest)
 
