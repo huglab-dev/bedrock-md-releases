@@ -18,6 +18,8 @@ En samling anteckningar kallas ett vault, och ett vault är en vanlig mapp. Du k
 
 ## Funktioner
 
+![Översikt över Bedrock: egenskaper, wikilänkar och todos i anteckningarna, synk med git, stöd för Obsidian-vault och kortkommandon för att öppna, söka, dagens anteckning, grafvy, kommandopalett och snabbanteckning](docs/funktioner.webp)
+
 ### Skriva
 - Live preview: markdown visas formaterad medan du skriver, och syntaxen syns bara på raden där markören står.
 - Egenskapspanel för frontmatter, med datum, status och taggar som du redigerar direkt.
